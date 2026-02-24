@@ -11,6 +11,7 @@ export default function Home() {
           <li>Excellent at following complex instructions</li>
           <li>Built with a focus on safety and helpfulness</li>
         </ul>
+        <p className="mt-6 text-2xl text-pink-500">This is a test</p>
       </div>
     </div>
   );
